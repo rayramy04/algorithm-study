@@ -4,3 +4,4 @@ if (x + r) > W or (x - r) < 0 or (y + r) > H or (y - r) < 0:
     print ("No")
 else:
     print("Yes")
+# 2nd try OK
